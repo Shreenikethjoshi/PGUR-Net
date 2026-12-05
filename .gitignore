@@ -1,0 +1,31 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & temporary files
+*.log
+tmux-*.log
+
+# Checkpoints & model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Datasets & evaluation outputs
+EUVP/
+euvp_evaluation_results/
+evaluation_results0/
+mixed_test_results/
+test_results_new_approach1/
+uda_test_results/
+test_outputs/
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.pdf
+!assets/*.png
+!assets/*.jpg
+!assets/*.pdf
